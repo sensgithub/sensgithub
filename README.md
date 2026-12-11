@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Svetlan!
+- 👋 Hi, I’m Svet!
 - 🌫️ Interested in databases, automation, scripting, containerisation etc. 
 - 💻 Terraform | Kubernetes enthusiast
 
